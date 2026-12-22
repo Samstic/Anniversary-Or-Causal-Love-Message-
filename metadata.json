@@ -1,0 +1,6 @@
+{
+  "name": "Aetheria — Digital Love Letter",
+  "description": "An intimate three-page digital love letter with floating hearts, dreamy romantic music, Dynamic Island safe-area support, and a space for an honest reply.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
